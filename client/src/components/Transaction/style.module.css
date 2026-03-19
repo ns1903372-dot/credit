@@ -1,0 +1,40 @@
+.transactionCard{
+    display: flex;
+    justify-content: space-between;
+    width: 50%;
+    border-radius: 10px;
+    padding: 1rem;
+    color: white;
+}
+.transactionAmountContainer{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    padding-right: 3rem;
+}
+.transactionDateContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.transactionDateContainer p{
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+.transactionAmountContainer p{
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+.transactionType{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+@media (max-width: 1024px) {
+    .transactionCard{
+        width: 100%;
+    }
+}

@@ -1,0 +1,24 @@
+.accountRecord{
+    width: 50%;
+    display: flex;
+    background-color: rgba(66, 165, 245, 0.2);
+    border-radius: 10px;
+    justify-content: space-between;
+    align-items: center;
+    color: rgba(0, 0, 0,0.6);
+    font-weight: 600;
+    font-size: 1.2rem;
+    padding-inline: 2rem;
+    cursor: pointer;
+}
+.accountRecordBalance{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+}
+
+@media (max-width: 1024px) {
+    .accountRecord{
+        width: 100%;
+    }
+}
